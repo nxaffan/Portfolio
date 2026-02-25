@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        text-align: center;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    header h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 18px;
+        opacity: 0.9;
+    }
+
+    section {
+        background: white;
+        color: #333;
+        margin: 20px auto;
+        padding: 25px;
+        width: 80%;
+        max-width: 600px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        transition: transform 0.3s ease;
+    }
+
+    section:hover {
+        transform: scale(1.05);
+    }
+
+    h2 {
+        margin-bottom: 15px;
+        color: #2a5298;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    ul li {
+        padding: 5px;
+        font-weight: bold;
+    }
+
+    button {
+        padding: 12px 25px;
+        background: #2a5298;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #1e3c72;
+        transform: scale(1.1);
+    }
+
+    #message {
+        margin-top: 15px;
+        font-weight: bold;
+        color: green;
+    }
+
+    footer {
+        margin-top: 30px;
+        padding: 15px;
+        font-size: 14px;
+        opacity: 0.8;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Student Portfolio</h1>
+    <p>Hello! I am learning HTML, CSS & JavaScript</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>My name is Affan. I am a student passionate about web development and technology.</p>
+</section>
+
+<section>
+    <h2>My Skills</h2>
+    <ul>
+        <li>✔ HTML</li>
+        <li>✔ CSS</li>
+        <li>✔ JavaScript</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+</section>
+
+<footer>
+    © 2026 My Portfolio | Designed by Affan
+</footer>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "Thank you for visiting my portfolio 😊";
+    }
+</script>
+
+</body>
+</html>
